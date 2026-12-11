@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Finder</title>
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+
+    
+    <header>
+        <h1> Meal Finder</h1>
+        <p>Find Your Favorite Meals</p>
+    </header>
+
+    
+    <nav>
+        <a href="#">Home</a>
+        <a href="#searchSection">Search Meals</a>
+        <a href="#footer">Contact</a>
+    </nav>
+
+    
+    <main>
+
+        <div class="search-section" id="searchSection">
+            <h2>Search Your Favorite Meal</h2>
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Enter meal name"
+            >
+
+            <input
+                type="number"
+                id="resultLimit"
+                placeholder="How many results?"
+                min="1"
+                value="5"
+            >
+
+            <button onclick="connect()">Search Meal</button>
+        </div>
+
+        
+        <p id="message"></p>
+
+        
+        <div id="displayArea" class="meal-container">
+        </div>
+
+        
+        <div class="show-container">
+            <button id="showAllBtn" onclick="showAll()" hidden>
+                SHOW ALL
+            </button>
+        </div>
+
+    </main>
+
+    
+    <footer id="footer">
+        <h3>Meal Finder</h3>
+        <p>Discover delicious meals from around the world.</p>
+        <p>© 2026 Meal Finder | MIS455 Project</p>
+    </footer>
+
+    <script src="final.js"></script>
+
+</body>
+</html>
